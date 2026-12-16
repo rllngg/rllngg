@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Erlangga 👋
 
-<!--
-**rllngg/rllngg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of **[renr.ai](https://renr.ai)** and software engineer based in Jakarta 🇮🇩.
+I work on infrastructure: sandboxing, isolation, and running workloads fast and safely.
 
-Here are some ideas to get you started:
+### 🔧 What I'm into
+- 🔥 **Firecracker** — microVMs that boot in milliseconds
+- 🐳 **Docker** — containers, packaging and deployment
+- 🛡️ **gVisor** — user-space kernel for stronger container isolation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Stack
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Firecracker](https://img.shields.io/badge/Firecracker-FF9900?logo=amazonaws&logoColor=white)
+
+### 📫 Reach me
+🌐 [renr.ai](https://renr.ai)
